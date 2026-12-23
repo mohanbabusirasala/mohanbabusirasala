@@ -1,8 +1,7 @@
 <!-- ==================== EXECUTIVE HEADER ==================== -->
-<img align="right" width="135" src="https://github.com/mohanbabusirasala.png" alt="Sirasala Mohan Babu" />
-<!-- To use a different photo, upload profile.jpg to your repo root and change src above to "./profile.jpg" -->
-
 # Sirasala Mohan Babu
+<!-- Optional custom portrait: upload profile.jpg to this repo and wrap the header in a 2-column table -->
+
 **B.Tech CSE (Artificial Intelligence & Machine Learning) Undergraduate**  
 Mohan Babu University, Tirupati · Andhra Pradesh, India
 
@@ -14,8 +13,6 @@ Second-year Computer Science & Engineering (AI & ML) student maintaining an **8.
   <a href="mailto:mohanumesh9951@gmail.com"><img src="https://img.shields.io/badge/mohanumesh9951%40gmail.com-1E293B?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=mohanbabusirasala&label=Profile+Views&color=1E293B&style=flat-square" alt="Profile Views" />
 </p>
-
-<br clear="right" />
 
 ---
 
@@ -37,43 +34,23 @@ Second-year Computer Science & Engineering (AI & ML) student maintaining an **8.
 
 ## Education
 
-<table>
-  <tr>
-    <td width="34%" align="center" valign="top">
-      <img src="https://img.shields.io/badge/CURRENT_DEGREE-0284C7?style=flat-square" alt="Current Degree" /><br /><br />
-      <strong>B.Tech – CSE (AI &amp; ML)</strong><br />
-      <sub>Mohan Babu University, Tirupati</sub><br /><br />
-      <img src="https://img.shields.io/badge/CGPA-8.6_(3rd_Sem)-0284C7?style=flat-square&amp;labelColor=1E293B" alt="8.6 CGPA" /><br />
-      <sub><code>2025 – 2029</code></sub>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <img src="https://img.shields.io/badge/HIGHER_SECONDARY-1E293B?style=flat-square" alt="Higher Secondary" /><br /><br />
-      <strong>Intermediate (Class XII)</strong><br />
-      <sub>Chaitanya Junior College</sub><br /><br />
-      <img src="https://img.shields.io/badge/Score-98.3%25-0284C7?style=flat-square&amp;labelColor=1E293B" alt="98.3%" /><br />
-      <sub><code>2023 – 2025</code></sub>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <img src="https://img.shields.io/badge/SECONDARY_SCHOOL-1E293B?style=flat-square" alt="Secondary School" /><br /><br />
-      <strong>SSC (Class X)</strong><br />
-      <sub>Sri Nikhila High School</sub><br /><br />
-      <img src="https://img.shields.io/badge/Score-94.5%25-0284C7?style=flat-square&amp;labelColor=1E293B" alt="94.5%" /><br />
-      <sub><code>2022 – 2023</code></sub>
-    </td>
-  </tr>
-</table>
+| Qualification | Institution | Academic Score | Period |
+| :--- | :--- | :--- | :--- |
+| **B.Tech – CSE (AI & ML)**<br /><sub>Current Degree</sub> | Mohan Babu University, Tirupati | ![8.6 CGPA](https://img.shields.io/badge/8.6_CGPA-3rd_Sem-0284C7?style=flat-square&labelColor=1E293B) | `2025 – 2029` |
+| **Intermediate (Class XII)**<br /><sub>Higher Secondary</sub> | Chaitanya Junior College | ![98.3%](https://img.shields.io/badge/98.3%25-Score-1E293B?style=flat-square&labelColor=0F172A) | `2023 – 2025` |
+| **SSC (Class X)**<br /><sub>Secondary School</sub> | Sri Nikhila High School | ![94.5%](https://img.shields.io/badge/94.5%25-Score-1E293B?style=flat-square&labelColor=0F172A) | `2022 – 2023` |
 
 ---
 
 ## Hackathons, Events & Certifications
 
-| Type | Program / Event | Issuing Organization | Details & Date | Certificate |
-| :--- | :--- | :--- | :--- | :--- |
-| ![Global Datathon](https://img.shields.io/badge/Global_Datathon-0284C7?style=flat-square) | **IBM Z Datathon 2026** | Shooting Stars Foundation & **IBM** *(WW IBM Z & LinuxONE)* | `17 Oct 2026` | [View](./certificates/ibm-z-datathon-2026.png) |
-| ![Tech Fest](https://img.shields.io/badge/Tech_Fest-1D4ED8?style=flat-square) | **YUKTHI 2026** *(Mohana Mantra)* | Mohan Babu University *(via Unstop)* | Team **Q-Power!** · `2026` | [View](./certificates/yukthi-2026.png) |
-| ![Robotics](https://img.shields.io/badge/Robotics-4F46E5?style=flat-square) | **RoboForge** | **ISTE**, Mohan Babu University | `#ISTE/NE01001` · `22 Sep 2026` | [View](./certificates/roboforge-iste.jpg) |
-| ![Workshop](https://img.shields.io/badge/Workshop-0F766E?style=flat-square) | **Fundamentals of Python Programming** | Coding Brains E-Academy | Online Workshop · `06 Sep 2026` | [View](./certificates/python-workshop.png) |
-| ![Coursework](https://img.shields.io/badge/Coursework-334155?style=flat-square) | **Introduction to Hardware Systems** | **Coursera** *(Computer Architecture)* | Online Coursework | — |
+| Program / Event | Issuing Organization | Details & Date | Certificate |
+| :--- | :--- | :--- | :--- |
+| **IBM Z Datathon 2026**<br /><sub>Global Datathon</sub> | Shooting Stars Foundation & **IBM**<br /><sub>WW IBM Z &amp; LinuxONE</sub> | `17 Oct 2026` | [View](./certificates/ibm-z-datathon-2026.png) |
+| **YUKTHI 2026**<br /><sub>Tech Fest · Mohana Mantra</sub> | Mohan Babu University<br /><sub>Hosted via Unstop</sub> | Team **Q-Power!**<br />`2026` | [View](./certificates/yukthi-2026.png) |
+| **RoboForge**<br /><sub>Technical Event</sub> | **ISTE**, Mohan Babu University<br /><sub>Tirupati, Andhra Pradesh</sub> | `#ISTE/NE01001`<br />`22 Sep 2026` | [View](./certificates/roboforge-iste.jpg) |
+| **Fundamentals of Python Programming**<br /><sub>Online Workshop</sub> | Coding Brains E-Academy | `06 Sep 2026` | [View](./certificates/python-workshop.png) |
+| **Introduction to Hardware Systems**<br /><sub>Online Coursework</sub> | **Coursera** | Coursework | — |
 
 <details open>
   <summary><strong>Certificate Gallery</strong></summary>
@@ -106,13 +83,19 @@ Second-year Computer Science & Engineering (AI & ML) student maintaining an **8.
 
 ## GitHub Activity
 
-<div align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=mohanbabusirasala&show_icons=true&include_all_commits=true&theme=github_dark&border_color=30363D&bg_color=0D1117&title_color=E6EDF3&icon_color=58A6FF&text_color=8B949E" alt="GitHub Stats" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohanbabusirasala&layout=compact&theme=github_dark&border_color=30363D&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E" alt="Top Languages" />
-</div>
+<table>
+  <tr>
+    <td width="58%" align="center" valign="middle">
+      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=mohanbabusirasala&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=A78BFA&text_color=C9D1D9" alt="GitHub Stats" />
+    </td>
+    <td width="42%" align="center" valign="middle">
+      <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohanbabusirasala&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Top Languages" />
+    </td>
+  </tr>
+</table>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=mohanbabusirasala&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=mohanbabusirasala&theme=tokyonight&background=0D1117&border=30363D&stroke=30363D&ring=38BDF8&fire=A78BFA&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=94A3B8" alt="GitHub Streak" />
 </div>
 
 ---
