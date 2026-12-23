@@ -51,33 +51,6 @@
 | **Fundamentals of Python Programming**<br /><sub>Online Workshop</sub> | Coding Brains E-Academy | `06 Sep 2026` | [View](./certificates/python-workshop.png) |
 | **Introduction to Hardware Systems**<br /><sub>Online Coursework</sub> | **Coursera** | Coursework | — |
 
-<details open>
-  <summary><strong>Certificate Gallery</strong></summary>
-  <br />
-  <table>
-    <tr>
-      <td width="50%" align="center" valign="top">
-        <a href="./certificates/ibm-z-datathon-2026.png"><img src="./certificates/ibm-z-datathon-2026.png" alt="IBM Z Datathon 2026" width="100%" /></a><br />
-        <sub><strong>IBM Z Datathon 2026</strong> · Shooting Stars Foundation &amp; IBM</sub>
-      </td>
-      <td width="50%" align="center" valign="top">
-        <a href="./certificates/yukthi-2026.png"><img src="./certificates/yukthi-2026.png" alt="YUKTHI 2026" width="100%" /></a><br />
-        <sub><strong>YUKTHI 2026 (Team Q-Power!)</strong> · MBU / Unstop</sub>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" align="center" valign="top">
-        <a href="./certificates/roboforge-iste.jpg"><img src="./certificates/roboforge-iste.jpg" alt="RoboForge ISTE" width="100%" /></a><br />
-        <sub><strong>RoboForge (#ISTE/NE01001)</strong> · ISTE, MBU</sub>
-      </td>
-      <td width="50%" align="center" valign="top">
-        <a href="./certificates/python-workshop.png"><img src="./certificates/python-workshop.png" alt="Fundamentals of Python Programming" width="100%" /></a><br />
-        <sub><strong>Fundamentals of Python Programming</strong> · Coding Brains</sub>
-      </td>
-    </tr>
-  </table>
-</details>
-
 ---
 
 ## GitHub Activity
