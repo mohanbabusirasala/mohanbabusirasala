@@ -44,13 +44,13 @@
 
 ## Hackathons, Events & Certifications
 
-| Program / Event | Issuing Organization | Details & Date |
-| :--- | :--- | :--- |
-| **IBM Z Datathon 2026**<br /><sub>Global Datathon</sub> | Shooting Stars Foundation & **IBM**<br /><sub>WW IBM Z &amp; LinuxONE</sub> | `17 Oct 2026` |
-| **YUKTHI 2026**<br /><sub>Tech Fest · Mohana Mantra</sub> | Mohan Babu University<br /><sub>Hosted via Unstop</sub> | Team **Q-Power!**<br />`2026` |
-| **RoboForge**<br /><sub>Technical Event</sub> | **ISTE**, Mohan Babu University<br /><sub>Tirupati, Andhra Pradesh</sub> | `#ISTE/NE01001`<br />`22 Sep 2026` |
-| **Fundamentals of Python Programming**<br /><sub>Online Workshop</sub> | Coding Brains E-Academy | `06 Sep 2026` |
-| **Introduction to Hardware Systems**<br /><sub>Online Coursework</sub> | **Coursera** | Coursework |
+| Program / Event | Issuing Organization | Details & Date | Certificates |
+| :--- | :--- | :--- | :--- |
+| **IBM Z Datathon 2026**<br /><sub>Global Datathon</sub> | Shooting Stars Foundation & **IBM**<br /><sub>WW IBM Z &amp; LinuxONE</sub> | `17 Oct 2026` | [View](./certificates/ibm-z-datathon-2026.png) |
+| **YUKTHI 2026**<br /><sub>Tech Fest · Mohana Mantra</sub> | Mohan Babu University<br /><sub>Hosted via Unstop</sub> | Team **Q-Power!**<br />`2026` | [View](./certificates/yukthi-2026.png) |
+| **RoboForge**<br /><sub>Technical Event</sub> | **ISTE**, Mohan Babu University<br /><sub>Tirupati, Andhra Pradesh</sub> | `#ISTE/NE01001`<br />`22 Sep 2026` | [View](./certificates/roboforge-iste.jpg) |
+| **Fundamentals of Python Programming**<br /><sub>Online Workshop</sub> | Coding Brains E-Academy | `06 Sep 2026` | [View](./certificates/python-workshop.png) |
+| **Introduction to Hardware Systems**<br /><sub>Online Coursework</sub> | **Coursera** | Coursework | — |
 
 <details open>
   <summary><strong>Certificate Gallery</strong></summary>
