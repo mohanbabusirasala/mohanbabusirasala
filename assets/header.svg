@@ -1,0 +1,37 @@
+<svg width="840" height="170" viewBox="0 0 840 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="840" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="55%" stop-color="#16223B" />
+      <stop offset="100%" stop-color="#1E3A8A" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="34" x2="0" y2="136" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#60A5FA" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="838" height="168" rx="14" fill="url(#bgGrad)" stroke="#334155" stroke-width="1.5" />
+
+  <!-- Subtle architectural grid accent on right -->
+  <g opacity="0.14" stroke="#38BDF8" stroke-width="1">
+    <line x1="650" y1="20" x2="820" y2="20" />
+    <line x1="680" y1="150" x2="820" y2="150" />
+    <circle cx="808" cy="36" r="2.5" fill="#38BDF8" />
+    <circle cx="792" cy="36" r="2.5" fill="#38BDF8" />
+    <circle cx="776" cy="36" r="2.5" fill="#38BDF8" />
+  </g>
+
+  <!-- Left vertical highlight bar -->
+  <rect x="32" y="34" width="5" height="102" rx="2.5" fill="url(#accentGrad)" />
+
+  <!-- Main Header Typography -->
+  <text x="54" y="69" fill="#F8FAFC" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.4">Sirasala Mohan Babu</text>
+  <text x="54" y="99" fill="#38BDF8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600">B.Tech CSE (Artificial Intelligence &amp; Machine Learning) Undergraduate</text>
+  <text x="54" y="126" fill="#CBD5E1" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400">Mohan Babu University, Tirupati  ·  Andhra Pradesh, India</text>
+
+  <!-- Right Standing Pill -->
+  <rect x="646" y="56" width="162" height="58" rx="10" fill="#0F172A" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2" />
+  <text x="727" y="81" text-anchor="middle" fill="#38BDF8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">8.6 CGPA</text>
+  <text x="727" y="101" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">2025 – 2029 · 3rd Sem</text>
+</svg>

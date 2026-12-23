@@ -1,0 +1,11 @@
+<svg width="840" height="56" viewBox="0 0 840 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footerGrad" x1="0" y1="0" x2="840" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A8A" />
+      <stop offset="50%" stop-color="#16223B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="838" height="54" rx="12" fill="url(#footerGrad)" stroke="#334155" stroke-width="1.2" />
+  <text x="420" y="33" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Andhra Pradesh, India  ·  Open to Collaborative Projects &amp; Learning  ·  mohanumesh9951@gmail.com</text>
+</svg>

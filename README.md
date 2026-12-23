@@ -1,13 +1,12 @@
-<!-- ==================== EXECUTIVE DARK-NAVY BANNER ==================== -->
+<!-- ==================== EXECUTIVE MIDNIGHT-NAVY HEADER ==================== -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0F172A,50:1E293B,100:1E3A8A&height=145&text=Sirasala%20Mohan%20Babu&fontSize=36&fontColor=F8FAFC&fontAlignY=42&desc=B.Tech%20CSE%20(AI%20%26%20ML)%20%C2%B7%20Mohan%20Babu%20University%2C%20Tirupati&descSize=16&descAlignY=66&animation=fadeIn" alt="Sirasala Mohan Babu" />
+  <img width="100%" src="./assets/header.svg" alt="Sirasala Mohan Babu — B.Tech CSE (AI & ML) Undergraduate, Mohan Babu University, Tirupati" />
 </div>
 
 <br />
 
 <p align="center">
-  Second-year <strong>B.Tech Computer Science &amp; Engineering (Artificial Intelligence &amp; Machine Learning)</strong> student maintaining an <strong>8.6 CGPA</strong>.<br />
-  Building strong foundations in <strong>Data Structures &amp; Algorithms (Java)</strong>, <strong>Python</strong>, and <strong>Web Technologies</strong> through hands-on projects and collaborative learning.
+  Second-year <strong>B.Tech Computer Science &amp; Engineering (AI &amp; ML)</strong> student focused on building strong foundations in <strong>Data Structures &amp; Algorithms (Java)</strong>, <strong>Python</strong>, and <strong>Web Technologies</strong> through hands-on projects and collaborative learning.
 </p>
 
 <p align="center">
@@ -21,11 +20,9 @@
 
 ## Education
 
-| Timeline | Qualification & Institution | Academic Standing |
-| :--- | :--- | :--- |
-| ![2025–2029](https://img.shields.io/badge/2025_%E2%80%93_2029-0F172A?style=for-the-badge) | **B.Tech — Computer Science & Engineering (AI & ML)**<br /><sub>Mohan Babu University, Tirupati · Andhra Pradesh *(2nd Year, 3rd Semester)*</sub> | ![8.6 CGPA](https://img.shields.io/badge/CGPA-8.6_(3rd_Sem)-0284C7?style=for-the-badge&labelColor=1E293B) |
-| ![2023–2025](https://img.shields.io/badge/2023_%E2%80%93_2025-1E293B?style=for-the-badge) | **Intermediate (Class XII)**<br /><sub>Chaitanya Junior College · Higher Secondary Education</sub> | ![98.3%](https://img.shields.io/badge/SCORE-98.3%25-0284C7?style=for-the-badge&labelColor=1E293B) |
-| ![2022–2023](https://img.shields.io/badge/2022_%E2%80%93_2023-334155?style=for-the-badge) | **Secondary School Certificate (Class X)**<br /><sub>Sri Nikhila High School · Secondary Education</sub> | ![94.5%](https://img.shields.io/badge/SCORE-94.5%25-0284C7?style=for-the-badge&labelColor=1E293B) |
+<div align="center">
+  <img width="100%" src="./assets/education.svg" alt="Education: B.Tech CSE (AI & ML) at Mohan Babu University (8.6 CGPA, 2025-2029); Intermediate Class XII at Chaitanya Junior College (98.3%, 2023-2025); SSC Class X at Sri Nikhila High School (94.5%, 2022-2023)" />
+</div>
 
 ---
 
@@ -86,24 +83,18 @@
 
 ## GitHub Activity
 
-<table>
-  <tr>
-    <td width="58%" align="center" valign="middle">
-      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=mohanbabusirasala&show_icons=true&bg_color=0F172A&border_color=1E293B&title_color=38BDF8&icon_color=60A5FA&text_color=E2E8F0&ring_color=38BDF8&border_radius=8" alt="GitHub Stats" />
-    </td>
-    <td width="42%" align="center" valign="middle">
-      <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohanbabusirasala&layout=compact&bg_color=0F172A&border_color=1E293B&title_color=38BDF8&text_color=E2E8F0&border_radius=8" alt="Top Languages" />
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mohanbabusirasala&show_icons=true&bg_color=0F172A&border_color=1E293B&title_color=38BDF8&icon_color=60A5FA&text_color=E2E8F0&ring_color=38BDF8&border_radius=10" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohanbabusirasala&layout=compact&bg_color=0F172A&border_color=1E293B&title_color=38BDF8&text_color=E2E8F0&border_radius=10" alt="Top Languages" />
+</div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=mohanbabusirasala&background=0F172A&border=1E293B&stroke=1E293B&ring=38BDF8&fire=60A5FA&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8&border_radius=8" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=mohanbabusirasala&background=0F172A&border=1E293B&stroke=1E293B&ring=38BDF8&fire=60A5FA&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8&border_radius=10" alt="GitHub Streak" />
 </div>
 
 <br />
 
 <!-- ==================== EXECUTIVE FOOTER ==================== -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:1E3A8A,50:1E293B,100:0F172A&height=55&text=Andhra%20Pradesh%2C%20India%20%C2%B7%20mohanumesh9951%40gmail.com&fontSize=14&fontColor=E2E8F0&fontAlignY=52" alt="Footer" />
+  <img width="100%" src="./assets/footer.svg" alt="Andhra Pradesh, India · Open to Collaborative Projects & Learning · mohanumesh9951@gmail.com" />
 </div>
