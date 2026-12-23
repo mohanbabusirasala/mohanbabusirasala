@@ -13,7 +13,6 @@
   <a href="https://www.linkedin.com/in/mohan-babu-sirasala-b5138a379"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.hackerrank.com/profile/mohanumesh9951"><img src="https://img.shields.io/badge/HackerRank-0F172A?style=for-the-badge&logo=hackerrank&logoColor=00EA64" alt="HackerRank" /></a>
   <a href="mailto:mohanumesh9951@gmail.com"><img src="https://img.shields.io/badge/Email-1E3A8A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=mohanbabusirasala&label=VIEWS&color=1E293B&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
