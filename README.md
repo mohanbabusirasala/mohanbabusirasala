@@ -21,7 +21,7 @@
 ## Education
 
 <div align="center">
-  <img width="100%" src="./assets/education.svg" alt="Education: B.Tech CSE (AI & ML) at Mohan Babu University (8.6 CGPA, 2025-2029); Intermediate Class XII at Chaitanya Junior College (98.3%, 2023-2025); SSC Class X at Sri Nikhila High School (94.5%, 2022-2023)" />
+  <img width="100%" src="./assets/education.svg" alt="Education: B.Tech CSE (AI & ML) at Mohan Babu University (8.6 CGPA, Currently pursuing 4th Sem); Intermediate Class XII at Chaitanya Junior College (98.3%, 2023-2025); SSC Class X at Sri Nikhila High School (94.5%, 2022-2023)" />
 </div>
 
 ---
@@ -44,13 +44,13 @@
 
 ## Hackathons, Events & Certifications
 
-| Program / Event | Issuing Organization | Details & Date | Certificate |
-| :--- | :--- | :--- | :--- |
-| **IBM Z Datathon 2026**<br /><sub>Global Datathon</sub> | Shooting Stars Foundation & **IBM**<br /><sub>WW IBM Z &amp; LinuxONE</sub> | `17 Oct 2026` | [View](./certificates/ibm-z-datathon-2026.png) |
-| **YUKTHI 2026**<br /><sub>Tech Fest · Mohana Mantra</sub> | Mohan Babu University<br /><sub>Hosted via Unstop</sub> | Team **Q-Power!**<br />`2026` | [View](./certificates/yukthi-2026.png) |
-| **RoboForge**<br /><sub>Technical Event</sub> | **ISTE**, Mohan Babu University<br /><sub>Tirupati, Andhra Pradesh</sub> | `#ISTE/NE01001`<br />`22 Sep 2026` | [View](./certificates/roboforge-iste.jpg) |
-| **Fundamentals of Python Programming**<br /><sub>Online Workshop</sub> | Coding Brains E-Academy | `06 Sep 2026` | [View](./certificates/python-workshop.png) |
-| **Introduction to Hardware Systems**<br /><sub>Online Coursework</sub> | **Coursera** | Coursework | — |
+| Program / Event | Issuing Organization | Details & Date |
+| :--- | :--- | :--- |
+| **IBM Z Datathon 2026**<br /><sub>Global Datathon</sub> | Shooting Stars Foundation & **IBM**<br /><sub>WW IBM Z &amp; LinuxONE</sub> | `17 Oct 2026` |
+| **YUKTHI 2026**<br /><sub>Tech Fest · Mohana Mantra</sub> | Mohan Babu University<br /><sub>Hosted via Unstop</sub> | Team **Q-Power!**<br />`2026` |
+| **RoboForge**<br /><sub>Technical Event</sub> | **ISTE**, Mohan Babu University<br /><sub>Tirupati, Andhra Pradesh</sub> | `#ISTE/NE01001`<br />`22 Sep 2026` |
+| **Fundamentals of Python Programming**<br /><sub>Online Workshop</sub> | Coding Brains E-Academy | `06 Sep 2026` |
+| **Introduction to Hardware Systems**<br /><sub>Online Coursework</sub> | **Coursera** | Coursework |
 
 <details open>
   <summary><strong>Certificate Gallery</strong></summary>

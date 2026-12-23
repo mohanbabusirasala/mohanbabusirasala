@@ -1,9 +1,8 @@
 <svg width="840" height="220" viewBox="0 0 840 220" fill="none" xmlns="http://www.w3.org/2000/svg">
   <!-- Card 1: B.Tech (Current) -->
   <rect x="8" y="8" width="264" height="204" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5" />
-  <rect x="28" y="28" width="102" height="24" rx="12" fill="#0284C7" fill-opacity="0.22" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1" />
-  <text x="79" y="44" text-anchor="middle" fill="#38BDF8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">2025 – 2029</text>
-  <text x="252" y="44" text-anchor="end" fill="#38BDF8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.6">CURRENT</text>
+  <rect x="28" y="28" width="186" height="24" rx="12" fill="#0284C7" fill-opacity="0.22" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1" />
+  <text x="121" y="44" text-anchor="middle" fill="#38BDF8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">Currently Pursuing 4th Sem</text>
 
   <text x="28" y="84" fill="#F8FAFC" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700">B.Tech – CSE (AI &amp; ML)</text>
   <text x="28" y="109" fill="#CBD5E1" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Mohan Babu University</text>
