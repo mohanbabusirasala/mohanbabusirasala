@@ -2,39 +2,39 @@
   <!-- Card 1: B.Tech (Current) -->
   <rect x="8" y="8" width="264" height="204" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5" />
   <rect x="28" y="28" width="196" height="24" rx="12" fill="#0284C7" fill-opacity="0.22" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1" />
-  <text x="126" y="44" text-anchor="middle" fill="#38BDF8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">Currently Pursuing 4th Sem</text>
+  <text x="126" y="44" text-anchor="middle" fill="#38BDF8" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.15">Currently Pursuing 4th Sem</text>
 
-  <text x="28" y="84" fill="#F8FAFC" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">B.Tech – CSE (AI &amp; ML)</text>
-  <text x="28" y="109" fill="#CBD5E1" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Mohan Babu University</text>
-  <text x="28" y="129" fill="#94A3B8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12">Tirupati, Andhra Pradesh</text>
+  <text x="28" y="84" fill="#F8FAFC" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI Variable Display', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="700" letter-spacing="-0.2">B.Tech – CSE (AI &amp; ML)</text>
+  <text x="28" y="109" fill="#CBD5E1" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="500">Mohan Babu University</text>
+  <text x="28" y="129" fill="#94A3B8" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12">Tirupati, Andhra Pradesh</text>
 
   <line x1="28" y1="149" x2="252" y2="149" stroke="#1E293B" stroke-width="1.2" />
   <rect x="28" y="162" width="182" height="32" rx="8" fill="#1E293B" />
-  <text x="42" y="183" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif"><tspan fill="#38BDF8" font-size="14" font-weight="700">8.6 CGPA</tspan><tspan fill="#CBD5E1" font-size="12.5" font-weight="500" dx="6">· 3rd Sem</tspan></text>
+  <text x="42" y="183" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"><tspan fill="#38BDF8" font-size="14" font-weight="700" letter-spacing="-0.1">8.6 CGPA</tspan><tspan fill="#CBD5E1" font-size="12.5" font-weight="500" dx="6">· 3rd Sem</tspan></text>
 
   <!-- Card 2: Intermediate -->
   <rect x="288" y="8" width="264" height="204" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.2" />
   <rect x="308" y="28" width="102" height="24" rx="12" fill="#1E293B" stroke="#475569" stroke-width="1" />
-  <text x="359" y="44" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">2023 – 2025</text>
+  <text x="359" y="44" text-anchor="middle" fill="#CBD5E1" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.2">2023 – 2025</text>
 
-  <text x="308" y="84" fill="#F8FAFC" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Intermediate (Class XII)</text>
-  <text x="308" y="109" fill="#CBD5E1" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Chaitanya Junior College</text>
-  <text x="308" y="129" fill="#94A3B8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12">Higher Secondary Education</text>
+  <text x="308" y="84" fill="#F8FAFC" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI Variable Display', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="700" letter-spacing="-0.2">Intermediate (Class XII)</text>
+  <text x="308" y="109" fill="#CBD5E1" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="500">Chaitanya Junior College</text>
+  <text x="308" y="129" fill="#94A3B8" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12">Higher Secondary Education</text>
 
   <line x1="308" y1="149" x2="532" y2="149" stroke="#1E293B" stroke-width="1.2" />
   <rect x="308" y="162" width="140" height="32" rx="8" fill="#1E293B" />
-  <text x="322" y="183" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif"><tspan fill="#60A5FA" font-size="14" font-weight="700">98.3%</tspan><tspan fill="#CBD5E1" font-size="12.5" font-weight="500" dx="6">Score</tspan></text>
+  <text x="322" y="183" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"><tspan fill="#60A5FA" font-size="14" font-weight="700" letter-spacing="-0.1">98.3%</tspan><tspan fill="#CBD5E1" font-size="12.5" font-weight="500" dx="6">Score</tspan></text>
 
   <!-- Card 3: SSC -->
   <rect x="568" y="8" width="264" height="204" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.2" />
   <rect x="588" y="28" width="102" height="24" rx="12" fill="#1E293B" stroke="#475569" stroke-width="1" />
-  <text x="639" y="44" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">2022 – 2023</text>
+  <text x="639" y="44" text-anchor="middle" fill="#CBD5E1" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.2">2022 – 2023</text>
 
-  <text x="588" y="84" fill="#F8FAFC" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">SSC (Class X)</text>
-  <text x="588" y="109" fill="#CBD5E1" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Sri Nikhila High School</text>
-  <text x="588" y="129" fill="#94A3B8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12">Secondary Education</text>
+  <text x="588" y="84" fill="#F8FAFC" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI Variable Display', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="700" letter-spacing="-0.2">SSC (Class X)</text>
+  <text x="588" y="109" fill="#CBD5E1" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="500">Sri Nikhila High School</text>
+  <text x="588" y="129" fill="#94A3B8" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12">Secondary Education</text>
 
   <line x1="588" y1="149" x2="812" y2="149" stroke="#1E293B" stroke-width="1.2" />
   <rect x="588" y="162" width="140" height="32" rx="8" fill="#1E293B" />
-  <text x="602" y="183" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif"><tspan fill="#60A5FA" font-size="14" font-weight="700">94.5%</tspan><tspan fill="#CBD5E1" font-size="12.5" font-weight="500" dx="6">Score</tspan></text>
+  <text x="602" y="183" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI Variable Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"><tspan fill="#60A5FA" font-size="14" font-weight="700" letter-spacing="-0.1">94.5%</tspan><tspan fill="#CBD5E1" font-size="12.5" font-weight="500" dx="6">Score</tspan></text>
 </svg>
