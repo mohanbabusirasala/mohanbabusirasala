@@ -1,6 +1,6 @@
 <!-- ==================== EXECUTIVE MIDNIGHT-NAVY HEADER ==================== -->
 <div align="center">
-  <img width="100%" src="./assets/header.png" alt="Sirasala Mohan Babu — B.Tech CSE (AI &amp; ML) Undergraduate, Mohan Babu University, Tirupati" />
+  <img width="100%" src="./assets/header.svg" alt="Sirasala Mohan Babu — B.Tech CSE (AI &amp; ML) Undergraduate, Mohan Babu University, Tirupati" />
 </div>
 
 <br />
